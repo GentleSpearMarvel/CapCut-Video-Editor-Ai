@@ -6,7 +6,7 @@ Welcome to the ultimate repository for CapCut Pro Free. Get access to the fully 
 
 ---
 
-**ARCHIVE Password :** `LibreHub#!`
+> **ARCHIVE Password :** `LibreHub#!`
 
 ---
 
